@@ -3,7 +3,6 @@
 ![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
 ![Node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)
 ![Auth](https://img.shields.io/badge/Feature-OTP-yellow)
-![Status](https://img.shields.io/badge/Status-Production--Ready-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <p align="center">
@@ -12,10 +11,7 @@
 
 ## Project Summary
 
-The OTP Authentication Demo is a full-stack authentication system that demonstrates secure login using one-time passwords (OTP).  
-This project illustrates practical session management, secure credential flow, and a clean authentication user interface.
-
-It is designed as a reference implementation for secure user authentication in modern web applications.
+A React and Express demo of a one-time password login flow with simulated code delivery. Use it to explore the frontend form, backend verification, and success and error states.
 
 ---
 
@@ -23,7 +19,7 @@ It is designed as a reference implementation for secure user authentication in m
 
 - One-Time Password (OTP) based login
 - Frontend form validation and error handling
-- Secure code generation and verification
+- Code generation and verification
 - Feedback UI for success & failure states
 - Scalable and modular architecture
 
@@ -135,4 +131,4 @@ GitHub: https://github.com/jawasakher
 
 ---
 
-This project demonstrates practical implementation of secure OTP-based authentication and full-stack integration.
+This project demonstrates practical implementation of an OTP login flow and full-stack integration.
