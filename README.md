@@ -1,13 +1,15 @@
 # OTP Authentication Demo
 
+A React and Express demo that walks through requesting and verifying a one-time code with simulated delivery.
+
+![OTP Authentication Demo preview](otp-demo-preview.png)
+
 ![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
 ![Node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)
 ![Auth](https://img.shields.io/badge/Feature-OTP-yellow)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-<p align="center">
-  <img src="otp-demo-preview.png" alt="OTP Authentication Demo Preview" width="800"/>
-</p>
+
 
 ## Project Summary
 
